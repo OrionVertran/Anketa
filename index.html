@@ -401,7 +401,7 @@
             </div>
         </details>
 
-        <details>
+        <details open="">
             <summary>ДАННЫЕ: НАВЫКИ</summary>
             <div class="details-content" id="skills-container">
                 <div class="custom-block">
@@ -419,16 +419,12 @@
             <div contenteditable="true">Водить это как дышать - настолько просто насколько это возможно, дайте этой девушке достаточно что-то мощное она уйдет так чтобы её мастерство на долго запомнили.</div>
         </div><div class="custom-block">
             <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
-            <div class="custom-block-title" contenteditable="true">Кажется я скрытная</div>
-            <div contenteditable="true">Нико знает как можно и как нужно передвигаться когда ты хочешь остаться незамеченной, будь это город, канализации, пустыня или поле боя она сможет ориентироваться свободно.</div>
-        </div><div class="custom-block">
-            <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
             <div class="custom-block-title" contenteditable="true">Техническая подкованность</div>
             <div contenteditable="true">Её знания распространяются далеко за её специализацию, она не потеряется в известных медикаментах, знает как обращаться с оружием и подобное. Конечно возможно эти знания никогда не достигнут вершин специалистов, но базовые понимая у неё всегда есть.</div>
         </div><div class="custom-block">
             <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
             <div class="custom-block-title" contenteditable="true">Медицинская помощь</div>
-            <div contenteditable="true"><div>уквально способность оказать базовую помощь себе или кому-то.,</div></div>
+            <div contenteditable="true"><div>Буквально способность оказать базовую помощь себе или кому-то.</div></div>
         </div><div class="custom-block">
             <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
             <div class="custom-block-title" contenteditable="true">Свобода передвижения</div>
@@ -461,7 +457,7 @@
             <button class="add-block-btn" onclick="addCustomBlock('race-features-container')">+ ДОБАВИТЬ РАСОВУЮ ОСОБЕННОСТЬ</button>
         </details>
 
-        <details>
+        <details open="">
             <summary>ДАННЫЕ: ОСОБЕННОСТИ</summary>
             <div class="details-content" id="features-container">
                 <div class="custom-block">
@@ -472,24 +468,28 @@
             <div class="custom-block">
             <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
             <div class="custom-block-title" contenteditable="true">Личная черта / Физическая мощь</div>
-            <div contenteditable="true">Все физические характеристики превосходят обычного человека в х2.</div>
+            <div contenteditable="true">Все физические характеристики превосходят обычного человека в х5.</div>
         </div></div>
             <button class="add-block-btn" onclick="addCustomBlock('features-container')">+ ДОБАВИТЬ ОСОБЕННОСТЬ</button>
         </details>
 
-        <details>
+        <details open="">
             <summary>ДАННЫЕ: СПОСОБНОСТИ</summary>
             <div class="details-content" id="abilities-container">
                 <div class="custom-block">
                     <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
                     <div class="custom-block-title" contenteditable="true">Пронзающий крик!</div>
-                    <div contenteditable="true">Издаёт прознающий вопль высоких частот словно банши, не защищенные или чувствительные к слуху существа получают оглушение в том числе происходит подобный эффект с механизмами способными воспринимать и обрабатывать звук. Крик может исходить исходит конусом до 15 метров или вокруг радиусом до 10 метров. В этих диапазонах он оглушает и вместе с этим звуковые волны буквально разрывают все с силой 1 класса пробития и оглушает на 2 поста.<br><br>Время срабатывания: 1 действие.<br>Время восстановления: 3 поста.</div>
+                    <div contenteditable="true">Издаёт прознающий вопль высоких частот словно банши, не защищенные или чувствительные к слуху существа получают оглушение в том числе происходит подобный эффект с механизмами способными воспринимать и обрабатывать звук. Крик может исходить исходит конусом до 15 метров или вокруг радиусом до 10 метров. В этих диапазонах он оглушает и вместе с этим звуковые волны буквально разрывают все с силой 1 класса пробития и оглушает на 6 действий.<br><br>Время срабатывания: 1 действие.<br>Время восстановления: 9 действий.</div>
                 </div>
-            </div>
+            <div class="custom-block">
+            <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
+            <div class="custom-block-title" contenteditable="true">Кажется я скрытная</div>
+            <div contenteditable="true">Нико знает как можно и как нужно передвигаться когда ты хочешь остаться незамеченной, будь это город, канализации, пустыня или поле боя она сможет ориентироваться свободно. При применении этой способности персонаж становится на много незаметнее, перестает издавать звуки своими действиями (Получает преимущество на броски скрытности так же).<br><br>Время срабатывания: 1 действие<br>Продолжительность: 6 действий<br>Время восстановления: 6 действий</div>
+        </div></div>
             <button class="add-block-btn" onclick="addCustomBlock('abilities-container')">+ ДОБАВИТЬ СПОСОБНОСТЬ</button>
         </details>
 
-        <details>
+        <details open="">
             <summary>ДАННЫЕ: СЛАБОСТИ</summary>
             <div class="details-content" id="weaknesses-container">
                 <div class="custom-block">
@@ -497,7 +497,11 @@
                     <div class="custom-block-title" contenteditable="true" style="color: var(--neon-red);">Критическая уязвимость</div>
                     <div contenteditable="true">Её могут легко очаровать девушки.</div>
                 </div>
-            </div>
+            <div class="custom-block">
+            <button class="del-btn" onclick="this.parentElement.remove()">[x]</button>
+            <div class="custom-block-title" contenteditable="true"><span style="color: rgb(255, 0, 60);">Критическая уязвимость</span></div>
+            <div contenteditable="true">Критическое повреждение ЦНС нарушает работу регенерации, требуется восстановление в течении 6 действий или девушка погибает.</div>
+        </div></div>
             <button class="add-block-btn" onclick="addCustomBlock('weaknesses-container')">+ ДОБАВИТЬ СЛАБОСТЬ</button>
         </details>
 
